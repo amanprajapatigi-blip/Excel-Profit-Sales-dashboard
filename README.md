@@ -6,7 +6,7 @@ Interactive Excel Sales &amp; Profitability Dashboard featuring KPI metrics, mon
 An interactive Excel dashboard developed to analyze sales performance and profitability across different regions, countries, product categories, and sales channels.
 
 ## Dashboard Preview
-Screenshot 2026-12-12 215005.png
+![Opera Dashboard Preview](./Screenshot%202026-12-12%20215005.png)
 
 ## Key Features
 - Net Revenue and Gross Profit KPIs
