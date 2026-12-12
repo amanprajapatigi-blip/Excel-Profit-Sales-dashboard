@@ -25,8 +25,7 @@ An interactive Excel dashboard developed to analyze sales performance and profit
 - Data Visualization
 
 ## Project Files
-- Excel Dashboard (.xlsx)
-- Dashboard Screenshot (.png)
-
+- `Opera Profit and Sales Dashboard.xlsx` – Interactive Excel dashboard.
+- `Screenshot 2026-12-12 215005.png` – Dashboard preview.
 ## Objective
 To transform raw sales data into meaningful business insights through interactive data visualization.
